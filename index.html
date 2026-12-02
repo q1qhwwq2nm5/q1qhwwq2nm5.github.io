@@ -1,0 +1,1164 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黑牛小说网_都市悬疑与玄幻连载_黑牛小说网书单与榜单</title>
+<meta name="description" content="黑牛小说网聚合都市悬疑、东方玄幻、科幻星际与历史权谋等多类型连载，提供新书速递、完本精品、分类索引、更新动态、深度书评与读者问答，适合追更读者按类型与评分挑选下一本书。">
+<meta name="keywords" content="都市悬疑连载,东方玄幻小说,科幻星际书单,完本精品推荐,网文更新排行">
+<style>
+:root{
+  --ink:#14161c;
+  --ink-2:#2a2e3a;
+  --ink-3:#565d6e;
+  --line:#e2e0d9;
+  --line-2:#cfccc2;
+  --paper:#f7f5f0;
+  --panel:#ffffff;
+  --panel-2:#fbfaf6;
+  --brand:#1b3a5c;
+  --brand-2:#2b5d8a;
+  --accent:#c2542a;
+  --accent-2:#e0a23c;
+  --ok:#2f6b4f;
+  --r-s:6px;
+  --r-m:10px;
+  --r-l:16px;
+  --sh-s:0 1px 2px rgba(20,22,28,.06);
+  --sh-m:0 4px 16px rgba(20,22,28,.08);
+  --sticky-h:96px;
+  --max:1320px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:"Noto Serif SC","Songti SC","SimSun",Georgia,"Microsoft YaHei",serif;
+  font-size:15.5px;line-height:1.75;
+}
+h1,h2,h3,h4{font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.35;margin:0}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--accent);text-decoration:underline}
+img{display:block;max-width:100%}
+ul,ol{margin:0;padding:0;list-style:none}
+p{margin:0 0 .85em}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:3px}
+.sans{font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+[id]{scroll-margin-top:calc(var(--sticky-h) + 14px)}
+
+/* ---------- 吸顶公告 + 页头 ---------- */
+.sticky-top{position:sticky;top:0;z-index:60;box-shadow:var(--sh-s)}
+.announce{
+  background:linear-gradient(90deg,#16283c,#1b3a5c 55%,#254d73);
+  color:#e9edf2;font-size:13px;letter-spacing:.2px;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;
+}
+.announce .wrap{display:flex;align-items:center;gap:10px;min-height:36px;padding-top:4px;padding-bottom:4px;flex-wrap:wrap}
+.announce .dot{width:7px;height:7px;border-radius:50%;background:var(--accent-2);flex:0 0 auto}
+.announce b{color:#fff;font-weight:600}
+.announce .ann-links{margin-left:auto;display:flex;gap:14px;flex-wrap:wrap}
+.announce a{color:#c9d6e4}
+.announce a:hover{color:#fff}
+header.site{
+  background:rgba(255,255,255,.97);backdrop-filter:blur(6px);
+  border-bottom:1px solid var(--line);
+}
+.hd{display:flex;align-items:center;gap:22px;min-height:60px;padding-top:8px;padding-bottom:8px}
+.brand{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.brand .mark{width:38px;height:38px;flex:0 0 auto}
+.brand .bt{display:flex;flex-direction:column;line-height:1.15}
+.brand .bt strong{
+  font-family:"Noto Sans SC","PingFang SC",sans-serif;font-size:19px;font-weight:800;
+  letter-spacing:.5px;color:var(--brand);
+}
+.brand .bt span{font-size:11px;color:var(--ink-3);letter-spacing:2px;font-family:"Noto Sans SC",sans-serif}
+nav.main{display:flex;gap:4px;flex-wrap:wrap;flex:1 1 auto}
+nav.main a{
+  font-family:"Noto Sans SC","PingFang SC",sans-serif;font-size:14px;color:var(--ink-2);
+  padding:6px 10px;border-radius:var(--r-s);
+}
+nav.main a:hover{background:#eef1f5;color:var(--brand);text-decoration:none}
+.hd-tools{display:flex;align-items:center;gap:8px;flex:0 0 auto}
+.searchbox{display:flex;align-items:center;border:1px solid var(--line-2);border-radius:20px;background:#fff;padding:2px 4px 2px 12px}
+.searchbox input{
+  border:0;outline:0;background:transparent;width:132px;font-size:13px;padding:5px 4px;
+  font-family:"Noto Sans SC",sans-serif;color:var(--ink);
+}
+.searchbox button{
+  border:0;border-radius:16px;background:var(--brand);color:#fff;font-size:12.5px;
+  padding:5px 12px;cursor:pointer;font-family:"Noto Sans SC",sans-serif;
+}
+.searchbox button:hover{background:var(--brand-2)}
+.btn-ghost{
+  font-family:"Noto Sans SC",sans-serif;font-size:13px;border:1px solid var(--line-2);
+  background:#fff;color:var(--ink-2);padding:6px 12px;border-radius:20px;cursor:pointer;
+}
+.btn-ghost:hover{border-color:var(--brand-2);color:var(--brand)}
+
+/* ---------- 首屏 ---------- */
+.hero{
+  position:relative;overflow:hidden;border-bottom:1px solid var(--line);
+  background:
+    radial-gradient(900px 320px at 82% -60px,rgba(43,93,138,.20),transparent 70%),
+    radial-gradient(700px 300px at 6% 120%,rgba(194,84,42,.13),transparent 70%),
+    linear-gradient(180deg,#fbfaf6,#f2efe8);
+}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:38px;align-items:center;padding-top:44px;padding-bottom:46px}
+.hero .kicker{
+  display:inline-flex;align-items:center;gap:8px;font-family:"Noto Sans SC",sans-serif;
+  font-size:12.5px;letter-spacing:1.6px;color:var(--brand);background:#e7edf4;
+  border:1px solid #d3dfeb;border-radius:20px;padding:4px 13px;margin-bottom:16px;
+}
+.hero h1{
+  font-size:clamp(30px,4.4vw,46px);font-weight:900;letter-spacing:1px;color:var(--ink);
+  margin-bottom:14px;
+}
+.hero h1 em{font-style:normal;color:var(--brand);position:relative}
+.hero h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:4px;height:9px;
+  background:linear-gradient(90deg,rgba(224,162,60,.5),rgba(224,162,60,.06));z-index:-1;border-radius:3px;
+}
+.hero .lede{font-size:16px;color:var(--ink-2);max-width:36em;margin-bottom:20px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:22px}
+.btn-primary{
+  display:inline-block;background:var(--brand);color:#fff;font-family:"Noto Sans SC",sans-serif;
+  font-size:14.5px;font-weight:600;padding:11px 24px;border-radius:26px;box-shadow:var(--sh-m);
+}
+.btn-primary:hover{background:#12293f;color:#fff;text-decoration:none}
+.btn-line{
+  display:inline-block;border:1px solid var(--line-2);background:#fff;color:var(--ink-2);
+  font-family:"Noto Sans SC",sans-serif;font-size:14.5px;padding:11px 22px;border-radius:26px;
+}
+.btn-line:hover{border-color:var(--brand-2);color:var(--brand);text-decoration:none}
+.hero-stats{display:flex;gap:26px;flex-wrap:wrap}
+.hero-stats div{font-family:"Noto Sans SC",sans-serif}
+.hero-stats b{display:block;font-size:22px;color:var(--brand);font-weight:800;line-height:1.2}
+.hero-stats span{font-size:12.5px;color:var(--ink-3)}
+.hero-art{position:relative}
+.hero-art svg{width:100%;height:auto;display:block;filter:drop-shadow(0 12px 28px rgba(20,22,28,.14))}
+.hero-art .caption{
+  margin-top:12px;font-family:"Noto Sans SC",sans-serif;font-size:12px;color:var(--ink-3);
+  text-align:center;letter-spacing:.5px;
+}
+
+/* ---------- 三栏门户 ---------- */
+.portal{display:grid;grid-template-columns:180px minmax(0,1fr) 268px;gap:26px;padding-top:32px;padding-bottom:56px;align-items:start}
+.rail-l,.rail-r{position:sticky;top:calc(var(--sticky-h) + 16px);display:flex;flex-direction:column;gap:18px}
+.rail-l{max-height:calc(100vh - var(--sticky-h) - 32px);overflow:auto;padding-right:2px}
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--r-m);
+  box-shadow:var(--sh-s);
+}
+.card-pad{padding:16px 16px 18px}
+.card-h{
+  font-family:"Noto Sans SC",sans-serif;font-size:13px;font-weight:700;letter-spacing:1px;
+  color:var(--brand);display:flex;align-items:center;gap:8px;
+  padding:12px 16px;border-bottom:1px solid var(--line);background:var(--panel-2);
+  border-radius:var(--r-m) var(--r-m) 0 0;
+}
+.card-h::before{content:"";width:4px;height:14px;border-radius:2px;background:var(--accent);flex:0 0 auto}
+.card-h .cnt{margin-left:auto;font-size:11.5px;font-weight:500;color:var(--ink-3);letter-spacing:0}
+
+.channel-nav li + li{border-top:1px dashed var(--line)}
+.channel-nav a{
+  display:flex;align-items:center;gap:8px;padding:9px 14px;font-size:14px;color:var(--ink-2);
+  font-family:"Noto Sans SC",sans-serif;
+}
+.channel-nav a:hover{background:#f1f5f9;color:var(--brand);text-decoration:none}
+.channel-nav a .n{margin-left:auto;font-size:11.5px;color:var(--ink-3)}
+.channel-nav a .sq{width:6px;height:6px;border-radius:1px;background:var(--line-2);flex:0 0 auto}
+.channel-nav a:hover .sq{background:var(--accent)}
+
+.side-note{font-size:12.5px;color:var(--ink-3);line-height:1.7}
+.side-note strong{color:var(--ink-2)}
+
+/* 主内容区 */
+.main-col{display:flex;flex-direction:column;gap:26px;min-width:0}
+section.block{background:var(--panel);border:1px solid var(--line);border-radius:var(--r-m);box-shadow:var(--sh-s);overflow:hidden}
+.block-hd{padding:18px 22px 14px;border-bottom:1px solid var(--line);display:flex;align-items:flex-end;gap:12px;flex-wrap:wrap}
+.block-hd h2{font-size:20px;font-weight:800;color:var(--ink);letter-spacing:.3px}
+.block-hd h2 .en{font-family:"Noto Sans SC",sans-serif;font-size:11.5px;letter-spacing:2px;color:var(--accent);display:block;font-weight:700;margin-bottom:2px}
+.block-hd .sub{font-size:13px;color:var(--ink-3);margin-left:auto;font-family:"Noto Sans SC",sans-serif}
+.block-bd{padding:20px 22px 24px}
+.prose p{color:var(--ink-2);font-size:15.5px}
+.prose strong{color:var(--ink)}
+.prose h3{font-size:16.5px;margin:20px 0 8px;color:var(--brand);font-weight:700;padding-left:10px;border-left:3px solid var(--accent-2)}
+.prose h3:first-child{margin-top:0}
+.prose ul{list-style:none;margin:0 0 14px}
+.prose ul li{position:relative;padding-left:18px;margin-bottom:7px;color:var(--ink-2);font-size:15px}
+.prose ul li::before{content:"";position:absolute;left:2px;top:.72em;width:6px;height:6px;border-radius:50%;background:var(--accent-2)}
+
+/* 精选卡片 */
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(238px,1fr));gap:16px}
+.book-card{border:1px solid var(--line);border-radius:var(--r-m);overflow:hidden;background:var(--panel-2);display:flex;flex-direction:column;transition:box-shadow .2s,transform .2s}
+.book-card:hover{box-shadow:var(--sh-m);transform:translateY(-2px)}
+.book-card .cover{position:relative;aspect-ratio:4/3;overflow:hidden;background:#dde3ea}
+.book-card .cover img{width:100%;height:100%;object-fit:cover}
+.book-card .cover .type{
+  position:absolute;left:8px;top:8px;background:rgba(20,22,28,.78);color:#fff;
+  font-family:"Noto Sans SC",sans-serif;font-size:11px;padding:2px 8px;border-radius:12px;letter-spacing:.5px;
+}
+.book-card .body{padding:12px 13px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.book-card h3{font-size:15.5px;font-weight:700;color:var(--ink)}
+.book-card h3 a{color:inherit}
+.book-card h3 a:hover{color:var(--accent);text-decoration:none}
+.book-card .desc{font-size:13px;color:var(--ink-3);line-height:1.65;flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:5px}
+.tag{font-family:"Noto Sans SC",sans-serif;font-size:11.5px;color:var(--brand);background:#e9eff5;border-radius:4px;padding:1px 7px}
+.tag.alt{background:#f6ece2;color:#a3541f}
+.tag.grey{background:#eef0f2;color:var(--ink-3)}
+.meta-row{display:flex;align-items:center;gap:10px;font-family:"Noto Sans SC",sans-serif;font-size:11.5px;color:var(--ink-3);border-top:1px dashed var(--line);padding-top:8px;margin-top:2px}
+.meta-row .score{color:var(--accent);font-weight:700;font-size:13px}
+.meta-row .hot{margin-left:auto}
+
+/* 最新更新列表 */
+.upd-list{display:flex;flex-direction:column}
+.upd-list li{display:grid;grid-template-columns:88px minmax(0,1fr) auto;gap:12px;align-items:baseline;padding:9px 0;border-bottom:1px dashed var(--line);font-size:14.5px}
+.upd-list li:last-child{border-bottom:0}
+.upd-list .t{font-family:"Noto Sans SC",sans-serif;font-size:12px;color:var(--ink-3);white-space:nowrap}
+.upd-list .nm{font-weight:600;color:var(--ink)}
+.upd-list .nm:hover{color:var(--accent)}
+.upd-list .sm{color:var(--ink-3);font-size:13.5px}
+.upd-list .badge{font-family:"Noto Sans SC",sans-serif;font-size:11px;padding:1px 7px;border-radius:10px;background:#eef3ec;color:var(--ok);white-space:nowrap}
+.upd-list .badge.new{background:#fbece4;color:#b04a20}
+
+/* 分类筛选 */
+.cat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-bottom:16px}
+.cat-btn{
+  font-family:"Noto Sans SC",sans-serif;font-size:14px;text-align:left;cursor:pointer;
+  background:var(--panel-2);border:1px solid var(--line);border-radius:var(--r-s);
+  padding:10px 12px;color:var(--ink-2);display:flex;align-items:center;gap:8px;
+}
+.cat-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.cat-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.cat-btn .c{margin-left:auto;font-size:11.5px;opacity:.75}
+.filter-note{font-family:"Noto Sans SC",sans-serif;font-size:13px;color:var(--ink-3);margin-bottom:12px}
+.filter-note b{color:var(--brand)}
+.filter-result{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
+.fr-item{border:1px solid var(--line);border-radius:var(--r-s);padding:10px 12px;background:var(--panel);font-size:14px}
+.fr-item .h{font-weight:700;color:var(--ink);font-family:"Noto Sans SC",sans-serif;font-size:14px}
+.fr-item .d{font-size:12.5px;color:var(--ink-3);line-height:1.6;margin-top:3px}
+.empty{font-family:"Noto Sans SC",sans-serif;font-size:14px;color:var(--ink-3);background:var(--panel-2);border:1px dashed var(--line-2);border-radius:var(--r-s);padding:18px;text-align:center}
+
+/* 榜单 */
+.rank-list{counter-reset:rk}
+.rank-list li{display:grid;grid-template-columns:26px minmax(0,1fr) auto;gap:10px;align-items:center;padding:9px 0;border-bottom:1px dashed var(--line)}
+.rank-list li:last-child{border-bottom:0}
+.rank-list li::before{
+  counter-increment:rk;content:counter(rk);font-family:"Noto Sans SC",sans-serif;
+  width:22px;height:22px;border-radius:5px;background:#eef1f5;color:var(--ink-3);
+  display:grid;place-items:center;font-size:12px;font-weight:700;
+}
+.rank-list li:nth-child(-n+3)::before{background:var(--brand);color:#fff}
+.rank-list .nm{font-size:14.5px;font-weight:600;color:var(--ink)}
+.rank-list .sm{display:block;font-size:12px;color:var(--ink-3);font-weight:400}
+.rank-list .v{font-family:"Noto Sans SC",sans-serif;font-size:12.5px;color:var(--accent);font-weight:700;white-space:nowrap}
+
+/* 评论 */
+.cmt-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+.cmt{background:var(--panel-2);border:1px solid var(--line);border-radius:var(--r-s);padding:12px 14px}
+.cmt .who{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.cmt .av{width:24px;height:24px;border-radius:50%;background:linear-gradient(135deg,#2b5d8a,#1b3a5c);color:#fff;font-family:"Noto Sans SC",sans-serif;font-size:11px;display:grid;place-items:center;flex:0 0 auto}
+.cmt .nick{font-family:"Noto Sans SC",sans-serif;font-size:13px;font-weight:700;color:var(--ink-2)}
+.cmt .st{margin-left:auto;font-size:11px;color:var(--accent-2);letter-spacing:1px}
+.cmt p{font-size:13.5px;color:var(--ink-2);margin:0;line-height:1.7}
+.cmt .subj{font-size:11.5px;color:var(--ink-3);margin-top:6px;font-family:"Noto Sans SC",sans-serif}
+
+/* 资讯 */
+.news-list{display:flex;flex-direction:column;gap:14px}
+.news{display:grid;grid-template-columns:132px minmax(0,1fr);gap:14px;align-items:start}
+.news img{width:132px;height:88px;object-fit:cover;border-radius:var(--r-s);border:1px solid var(--line)}
+.news h3{font-size:15.5px;margin-bottom:4px}
+.news h3 a{color:var(--ink)}
+.news h3 a:hover{color:var(--accent);text-decoration:none}
+.news .dt{font-family:"Noto Sans SC",sans-serif;font-size:11.5px;color:var(--ink-3);margin-bottom:4px}
+.news p{font-size:13.5px;color:var(--ink-3);margin:0;line-height:1.65}
+
+/* 相关推荐 标签索引 */
+.tag-index{display:flex;flex-wrap:wrap;gap:8px}
+.tag-index a{
+  font-family:"Noto Sans SC",sans-serif;font-size:13px;color:var(--ink-2);
+  border:1px solid var(--line-2);background:var(--panel-2);border-radius:20px;padding:5px 13px;
+}
+.tag-index a:hover{border-color:var(--brand-2);color:var(--brand);text-decoration:none;background:#eef3f8}
+
+/* FAQ */
+.faq details{border-bottom:1px solid var(--line);padding:2px 0}
+.faq details:last-child{border-bottom:0}
+.faq summary{
+  cursor:pointer;list-style:none;padding:12px 30px 12px 0;position:relative;
+  font-family:"Noto Sans SC",sans-serif;font-size:15px;font-weight:600;color:var(--ink);
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";position:absolute;right:4px;top:50%;transform:translateY(-50%);
+  font-size:20px;color:var(--accent);font-weight:400;line-height:1;
+}
+.faq details[open] summary::after{content:"–"}
+.faq summary:hover{color:var(--brand)}
+.faq .ans{font-size:14.5px;color:var(--ink-2);padding:0 0 14px;line-height:1.8}
+
+/* 体验指南步骤 */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;counter-reset:st}
+.step{background:var(--panel-2);border:1px solid var(--line);border-radius:var(--r-m);padding:14px 15px;counter-increment:st;position:relative}
+.step::before{
+  content:counter(st,decimal-leading-zero);font-family:"Noto Sans SC",sans-serif;
+  font-size:12px;font-weight:800;color:#fff;background:var(--brand);
+  display:inline-grid;place-items:center;width:26px;height:22px;border-radius:5px;margin-bottom:8px;
+}
+.step h3{font-size:15px;margin-bottom:5px;color:var(--ink)}
+.step p{font-size:13.5px;color:var(--ink-3);margin:0;line-height:1.7}
+
+/* 侧栏榜单/更新流 */
+.mini-list li{padding:8px 0;border-bottom:1px dashed var(--line);font-size:13.5px}
+.mini-list li:last-child{border-bottom:0}
+.mini-list .nm{font-family:"Noto Sans SC",sans-serif;font-weight:600;color:var(--ink-2);font-size:13.5px}
+.mini-list .nm:hover{color:var(--accent)}
+.mini-list .sm{display:block;font-size:12px;color:var(--ink-3);line-height:1.55;margin-top:2px}
+
+/* 页尾 */
+footer.site{background:#121a24;color:#b9c4d0;margin-top:8px}
+.foot-top{display:grid;grid-template-columns:1.3fr repeat(3,minmax(0,.9fr));gap:30px;padding:38px 0 28px}
+.foot-brand .bf{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.foot-brand .bf strong{font-family:"Noto Sans SC",sans-serif;font-size:19px;color:#fff;font-weight:800;letter-spacing:.5px}
+.foot-brand p{font-size:13px;color:#8d9aa9;line-height:1.75;max-width:30em}
+.foot-col h4{font-family:"Noto Sans SC",sans-serif;font-size:13px;color:#fff;letter-spacing:1.2px;margin-bottom:12px}
+.foot-col li{margin-bottom:8px}
+.foot-col a{font-size:13.5px;color:#9fadbc;font-family:"Noto Sans SC",sans-serif}
+.foot-col a:hover{color:#fff;text-decoration:none}
+.foot-bot{border-top:1px solid #22303d;padding:16px 0 26px;font-size:12.5px;color:#74828f;display:flex;gap:16px;flex-wrap:wrap;align-items:center;font-family:"Noto Sans SC",sans-serif}
+.foot-bot .sep{margin-left:auto}
+
+@media (max-width:1120px){
+  .portal{grid-template-columns:160px minmax(0,1fr)}
+  .rail-r{grid-column:1/-1;position:static;max-height:none;flex-direction:row;flex-wrap:wrap}
+  .rail-r > .card{flex:1 1 260px}
+}
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr;gap:26px}
+  .hero-art{order:2;max-width:520px}
+  .portal{grid-template-columns:1fr;gap:20px}
+  .rail-l{position:static;max-height:none;order:2}
+  .rail-r{order:3}
+  .main-col{order:1}
+  .channel-nav ul{display:flex;flex-wrap:wrap;gap:6px;padding:10px}
+  .channel-nav li + li{border-top:0}
+  .channel-nav a{border:1px solid var(--line);border-radius:20px;padding:5px 12px;font-size:13px}
+  .channel-nav a .n{display:none}
+  .foot-top{grid-template-columns:1fr 1fr}
+}
+@media (max-width:740px){
+  :root{--sticky-h:104px}
+  body{font-size:15px}
+  .hd{flex-wrap:wrap;gap:10px;padding-top:8px;padding-bottom:8px}
+  nav.main{order:3;width:100%;overflow-x:auto;flex-wrap:nowrap;padding-bottom:2px}
+  nav.main a{white-space:nowrap}
+  .hd-tools{margin-left:auto}
+  .searchbox input{width:96px}
+  .hero .wrap{padding-top:30px;padding-bottom:32px}
+  .block-bd{padding:16px 15px 20px}
+  .block-hd{padding:15px 15px 12px}
+  .upd-list li{grid-template-columns:minmax(0,1fr) auto;gap:6px}
+  .upd-list .t{grid-column:1/-1;font-size:11.5px}
+  .news{grid-template-columns:1fr}
+  .news img{width:100%;height:150px}
+  .grid-cards{grid-template-columns:1fr 1fr}
+  .book-card .desc{font-size:12.5px}
+  .foot-top{grid-template-columns:1fr;gap:22px}
+  .announce .ann-links{margin-left:0}
+}
+@media (max-width:400px){
+  .grid-cards{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-top">
+  <div class="announce">
+    <div class="wrap">
+      <span class="dot" aria-hidden="true"></span>
+      <span>本周新增 <b>46 章</b>连载更新 · 悬疑频道《雾港第七码头》进入终卷 · <b>完本精品库</b>新增 3 部</span>
+      <span class="ann-links">
+        <a href="#updates">更新动态</a>
+        <a href="#rank">完结榜</a>
+        <a href="#faq">新人问答</a>
+      </span>
+    </div>
+  </div>
+  <header class="site">
+    <div class="wrap hd">
+      <a class="brand" href="#top" aria-label="黑牛小说网 首页">
+        <svg class="mark" viewBox="0 0 48 48" role="img" aria-label="黑牛小说网图形标志">
+          <rect x="1.5" y="1.5" width="45" height="45" rx="11" fill="#1b3a5c"/>
+          <path d="M12 15.5c0-1.4 1.1-2.5 2.5-2.5h3.1c.9 0 1.7.5 2.1 1.2l2.6 4.3h5.4l2.6-4.3c.4-.7 1.2-1.2 2.1-1.2h3.1c1.4 0 2.5 1.1 2.5 2.5v17c0 1.4-1.1 2.5-2.5 2.5h-2.6c-1.4 0-2.5-1.1-2.5-2.5V23l-3.4 5.3c-.9 1.4-3.1 1.4-4 0L20 23v9.5c0 1.4-1.1 2.5-2.5 2.5h-3C13.1 35 12 33.9 12 32.5v-17z" fill="#f7f5f0"/>
+          <circle cx="36" cy="13" r="4" fill="#c2542a"/>
+        </svg>
+        <span class="bt"><strong>黑牛小说网</strong><span>HEI NIU FICTION</span></span>
+      </a>
+      <nav class="main" aria-label="主导航">
+        <a href="#overview">站内概览</a>
+        <a href="#picks">精选书目</a>
+        <a href="#updates">更新动态</a>
+        <a href="#cats">分类索引</a>
+        <a href="#deep">深度解析</a>
+        <a href="#guide">阅读指南</a>
+        <a href="#rank">榜单</a>
+        <a href="#faq">问答</a>
+        <a href="#news">资讯</a>
+      </nav>
+      <div class="hd-tools">
+        <form class="searchbox" role="search" id="searchForm" aria-label="站内书目查找">
+          <input type="search" id="q" name="q" placeholder="搜书名 / 类型" aria-label="输入书名或类型关键词">
+          <button type="submit">查找</button>
+        </form>
+        <button class="btn-ghost" type="button" id="bookmarkHint">加入书架</button>
+      </div>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div>
+        <span class="kicker">连载 · 完本 · 书单 · 书评</span>
+        <h1 id="heroTitle">黑牛小说网</h1>
+        <p class="lede">一个以都市悬疑、东方玄幻、科幻星际、历史权谋与女性成长为主线的中文长篇连载站点。这里按类型整理正在更新的书目、已经完结的口碑作品，以及编辑与读者共同筛选的入门书单，方便你按更新节奏和爽点偏好决定下一本追什么。</p>
+        <div class="cta">
+          <a class="btn-primary" href="#picks">浏览精选书目</a>
+          <a class="btn-line" href="#updates">查看今日更新</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>1,860+</b><span>在架连载</span></div>
+          <div><b>312</b><span>完本精品</span></div>
+          <div><b>日均 46 章</b><span>更新节奏</span></div>
+          <div><b>9 大分类</b><span>垂类索引</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <svg viewBox="0 0 460 380" role="img" aria-label="黑牛小说网书架与章节流示意图">
+          <defs>
+            <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#1b3a5c"/><stop offset="1" stop-color="#2b5d8a"/>
+            </linearGradient>
+            <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#fbfaf6"/><stop offset="1" stop-color="#e8e4da"/>
+            </linearGradient>
+          </defs>
+          <rect x="0" y="0" width="460" height="380" rx="18" fill="url(#g2)"/>
+          <rect x="26" y="30" width="408" height="230" rx="12" fill="#ffffff" stroke="#d8d4c9"/>
+          <rect x="26" y="30" width="408" height="46" rx="12" fill="url(#g1)"/>
+          <rect x="26" y="64" width="408" height="12" fill="url(#g1)"/>
+          <circle cx="48" cy="53" r="5" fill="#e0a23c"/>
+          <circle cx="64" cy="53" r="5" fill="#c2542a" opacity=".85"/>
+          <circle cx="80" cy="53" r="5" fill="#f7f5f0" opacity=".6"/>
+          <rect x="250" y="46" width="160" height="14" rx="7" fill="#ffffff" opacity=".22"/>
+          <g>
+            <rect x="48" y="96" width="66" height="142" rx="6" fill="#1b3a5c"/>
+            <rect x="48" y="96" width="66" height="142" rx="6" fill="none" stroke="#12293f"/>
+            <rect x="56" y="106" width="50" height="6" rx="3" fill="#e0a23c" opacity=".9"/>
+            <rect x="56" y="120" width="34" height="5" rx="2.5" fill="#ffffff" opacity=".55"/>
+            <rect x="56" y="132" width="44" height="5" rx="2.5" fill="#ffffff" opacity=".35"/>
+            <rect x="56" y="144" width="40" height="5" rx="2.5" fill="#ffffff" opacity=".35"/>
+            <rect x="56" y="200" width="30" height="5" rx="2.5" fill="#ffffff" opacity=".28"/>
+          </g>
+          <g>
+            <rect x="126" y="110" width="66" height="128" rx="6" fill="#c2542a"/>
+            <rect x="134" y="120" width="50" height="6" rx="3" fill="#f7f5f0" opacity=".9"/>
+            <rect x="134" y="134" width="34" height="5" rx="2.5" fill="#ffffff" opacity=".6"/>
+            <rect x="134" y="146" width="44" height="5" rx="2.5" fill="#ffffff" opacity=".4"/>
+            <rect x="134" y="202" width="26" height="5" rx="2.5" fill="#ffffff" opacity=".3"/>
+          </g>
+          <g>
+            <rect x="204" y="104" width="66" height="134" rx="6" fill="#2f6b4f"/>
+            <rect x="212" y="114" width="50" height="6" rx="3" fill="#e0a23c" opacity=".9"/>
+            <rect x="212" y="128" width="34" height="5" rx="2.5" fill="#ffffff" opacity=".6"/>
+            <rect x="212" y="140" width="44" height="5" rx="2.5" fill="#ffffff" opacity=".4"/>
+            <rect x="212" y="152" width="38" height="5" rx="2.5" fill="#ffffff" opacity=".4"/>
+            <rect x="212" y="204" width="30" height="5" rx="2.5" fill="#ffffff" opacity=".3"/>
+          </g>
+          <g>
+            <rect x="282" y="118" width="66" height="120" rx="6" fill="#565d6e"/>
+            <rect x="290" y="128" width="50" height="6" rx="3" fill="#e0a23c" opacity=".9"/>
+            <rect x="290" y="142" width="34" height="5" rx="2.5" fill="#ffffff" opacity=".6"/>
+            <rect x="290" y="154" width="44" height="5" rx="2.5" fill="#ffffff" opacity=".4"/>
+            <rect x="290" y="206" width="26" height="5" rx="2.5" fill="#ffffff" opacity=".3"/>
+          </g>
+          <g>
+            <rect x="360" y="128" width="58" height="110" rx="6" fill="#e0a23c"/>
+            <rect x="367" y="138" width="44" height="6" rx="3" fill="#1b3a5c" opacity=".85"/>
+            <rect x="367" y="152" width="30" height="5" rx="2.5" fill="#1b3a5c" opacity=".5"/>
+            <rect x="367" y="164" width="38" height="5" rx="2.5" fill="#1b3a5c" opacity=".4"/>
+            <rect x="367" y="206" width="24" height="5" rx="2.5" fill="#1b3a5c" opacity=".35"/>
+          </g>
+          <rect x="26" y="268" width="408" height="84" rx="12" fill="#ffffff" stroke="#d8d4c9"/>
+          <rect x="44" y="286" width="120" height="10" rx="5" fill="#1b3a5c" opacity=".8"/>
+          <rect x="44" y="308" width="330" height="8" rx="4" fill="#dcd8cd"/>
+          <rect x="44" y="324" width="270" height="8" rx="4" fill="#e6e2d8"/>
+          <rect x="352" y="284" width="64" height="22" rx="11" fill="#c2542a"/>
+          <text x="384" y="299" font-size="11" fill="#fff" text-anchor="middle" font-family="sans-serif">追更</text>
+        </svg>
+        <p class="caption">书架 · 章节流 · 追更提醒</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 三栏门户 -->
+  <div class="wrap portal">
+
+    <!-- 左频道栏 -->
+    <aside class="rail-l" aria-label="频道索引">
+      <div class="card">
+        <div class="card-h">频道索引</div>
+        <ul class="channel-nav">
+          <li><a href="#cats"><span class="sq"></span>都市悬疑<span class="n">248</span></a></li>
+          <li><a href="#cats"><span class="sq"></span>东方玄幻<span class="n">326</span></a></li>
+          <li><a href="#cats"><span class="sq"></span>科幻星际<span class="n">184</span></a></li>
+          <li><a href="#cats"><span class="sq"></span>历史权谋<span class="n">152</span></a></li>
+          <li><a href="#cats"><span class="sq"></span>女性成长<span class="n">196</span></a></li>
+          <li><a href="#cats"><span class="sq"></span>刑侦推理<span class="n">138</span></a></li>
+          <li><a href="#cats"><span class="sq"></span>武侠江湖<span class="n">112</span></a></li>
+          <li><a href="#cats"><span class="sq"></span>轻喜剧日常<span class="n">168</span></a></li>
+          <li><a href="#cats"><span class="sq"></span>无限流副本<span class="n">94</span></a></li>
+          <li><a href="#cats"><span class="sq"></span>青春校园<span class="n">142</span></a></li>
+        </ul>
+      </div>
+      <div class="card card-pad side-note">
+        <strong>更新节奏说明</strong><br>
+        悬疑与刑侦类多为隔日双更，玄幻与星际类以日更为主，完本作品统一标注总章数与完结时间，便于判断投入时长。
+      </div>
+    </aside>
+
+    <!-- 主内容 -->
+    <div class="main-col">
+
+      <!-- 1 概览 -->
+      <section class="block" id="overview" aria-labelledby="h-overview">
+        <div class="block-hd">
+          <h2 id="h-overview"><span class="en">OVERVIEW</span>黑牛小说网在做什么：一张类型地图</h2>
+          <span class="sub">约 420 字 · 分类与方向</span>
+        </div>
+        <div class="block-bd prose">
+          <p>黑牛小说网是一个以中文长篇连载为核心的内容站，书目集中在九个方向：都市悬疑、东方玄幻、科幻星际、历史权谋、女性成长、刑侦推理、武侠江湖、轻喜剧日常与无限流副本。每个方向下再按叙事节拍细分，例如悬疑分支会拆成“社会派推理”“双线追凶”“城市怪谈”，玄幻分支会拆成“宗门成长”“族群战争”“修真经营”。这种拆法不是为了分类好看，而是让你在几十万字之前就知道这本书的节奏是慢热铺垫还是三章一个钩子。</p>
+          <p>当前值得关注的几条线：都市悬疑的《雾港第七码头》进入终卷，作者把前二十万字的支线全部回收；东方玄幻的《赤霄山志》以“宗门账房”视角写修真经营，是目前站内讨论度最高的非典型成长流；科幻星际的《半人马座来信》用硬设定包裹家庭叙事，被不少读者当作入门科幻的第一本。历史权谋方向则以《北门待漏》为代表，重制度、轻打斗，适合喜欢看公文与人事博弈的读者。</p>
+          <p>如果你是第一次来，建议先看“精选书目”里的十二本，再对照“分类索引”确认自己的爽点偏好；已经追更多年的老读者可以直接去“更新动态”和“榜单”，那里按章节进度与完本状态做了排序。整站书目均标注类型、连载状态、总字数与最近更新时间，方便你在十分钟内判断一本书是否值得投入。</p>
+        </div>
+      </section>
+
+      <!-- 2 精选内容推荐 -->
+      <section class="block" id="picks" aria-labelledby="h-picks">
+        <div class="block-hd">
+          <h2 id="h-picks"><span class="en">PICKS</span>精选书目：十二本可直接开读</h2>
+          <span class="sub">按类型 · 评分 · 更新状态</span>
+        </div>
+        <div class="block-bd">
+          <div class="grid-cards">
+
+            <article class="book-card">
+              <div class="cover">
+                <img src="https://picsum.photos/seed/heiniu-wugang07/400/300" width="400" height="300" loading="lazy" alt="雾港第七码头港口夜雾封面">
+                <span class="type">都市悬疑</span>
+              </div>
+              <div class="body">
+                <h3><a href="#deep">雾港第七码头</a></h3>
+                <p class="desc">以港口缉私为背景的双线追凶，一条线走案情，一条线走十年前旧案。终卷开始回收所有支线，适合能接受慢热铺垫的读者。</p>
+                <div class="tags"><span class="tag">双线追凶</span><span class="tag alt">社会派</span><span class="tag grey">终卷</span></div>
+                <div class="meta-row"><span class="score">9.1</span><span>连载 · 78 万字</span><span class="hot">追更 3.2 万</span></div>
+              </div>
+            </article>
+
+            <article class="book-card">
+              <div class="cover">
+                <img src="https://picsum.photos/seed/heiniu-chixiao12/400/300" width="400" height="300" loading="lazy" alt="赤霄山志宗门账房封面">
+                <span class="type">东方玄幻</span>
+              </div>
+              <div class="body">
+                <h3><a href="#deep">赤霄山志</a></h3>
+                <p class="desc">用宗门账房先生的视角写修真经营，算灵石、管人事、谈供奉。打斗不多，但资源调度写得极细，是近年少见的非典型成长流。</p>
+                <div class="tags"><span class="tag">修真经营</span><span class="tag alt">群像</span><span class="tag grey">日更</span></div>
+                <div class="meta-row"><span class="score">8.9</span><span>连载 · 112 万字</span><span class="hot">追更 4.6 万</span></div>
+              </div>
+            </article>
+
+            <article class="book-card">
+              <div class="cover">
+                <img src="https://picsum.photos/seed/heiniu-banrenma03/400/300" width="400" height="300" loading="lazy" alt="半人马座来信星际通信封面">
+                <span class="type">科幻星际</span>
+              </div>
+              <div class="body">
+                <h3><a href="#deep">半人马座来信</a></h3>
+                <p class="desc">硬设定包裹家庭叙事：一次跨越四点三光年的通信，牵出三代人的选择。设定密度高，但每章都留了可读的情感落点。</p>
+                <div class="tags"><span class="tag">硬科幻</span><span class="tag alt">家庭叙事</span><span class="tag grey">双更</span></div>
+                <div class="meta-row"><span class="score">8.8</span><span>连载 · 64 万字</span><span class="hot">追更 1.9 万</span></div>
+              </div>
+            </article>
+
+            <article class="book-card">
+              <div class="cover">
+                <img src="https://picsum.photos/seed/heiniu-beimen09/400/300" width="400" height="300" loading="lazy" alt="北门待漏历史权谋封面">
+                <span class="type">历史权谋</span>
+              </div>
+              <div class="body">
+                <h3><a href="#deep">北门待漏</a></h3>
+                <p class="desc">以台谏官的日常为切口写官制博弈，大量篇幅在公文、人事与朝会流程上。喜欢制度流的读者会觉得过瘾，追打斗的慎入。</p>
+                <div class="tags"><span class="tag">制度流</span><span class="tag alt">官制博弈</span><span class="tag grey">隔日更</span></div>
+                <div class="meta-row"><span class="score">9.0</span><span>连载 · 96 万字</span><span class="hot">追更 2.4 万</span></div>
+              </div>
+            </article>
+
+            <article class="book-card">
+              <div class="cover">
+                <img src="https://picsum.photos/seed/heiniu-chunshan05/400/300" width="400" height="300" loading="lazy" alt="春山有信女性成长封面">
+                <span class="type">女性成长</span>
+              </div>
+              <div class="body">
+                <h3><a href="#deep">春山有信</a></h3>
+                <p class="desc">小城邮局女职员的三段人生，从代写书信写到手机短信。语言克制，章节短，适合通勤碎片时间阅读。</p>
+                <div class="tags"><span class="tag">现实题材</span><span class="tag alt">小城叙事</span><span class="tag grey">完结</span></div>
+                <div class="meta-row"><span class="score">9.3</span><span>完本 · 42 万字</span><span class="hot">收藏 5.8 万</span></div>
+              </div>
+            </article>
+
+            <article class="book-card">
+              <div class="cover">
+                <img src="https://picsum.photos/seed/heiniu-tiedao11/400/300" width="400" height="300" loading="lazy" alt="凌晨四点的铁道刑侦推理封面">
+                <span class="type">刑侦推理</span>
+              </div>
+              <div class="body">
+                <h3><a href="#deep">凌晨四点的铁道</a></h3>
+                <p class="desc">以铁路公安为背景的单元案件集，每 8—10 章一个完整案子，主线藏在列车时刻表里。适合喜欢本格推理的读者。</p>
+                <div class="tags"><span class="tag">单元案件</span><span class="tag alt">本格推理</span><span class="tag grey">日更</span></div>
+                <div class="meta-row"><span class="score">8.7</span><span>连载 · 88 万字</span><span class="hot">追更 2.1 万</span></div>
+              </div>
+            </article>
+
+            <article class="book-card">
+              <div class="cover">
+                <img src="https://picsum.photos/seed/heiniu-jianxue14/400/300" width="400" height="300" loading="lazy" alt="剑雪楼江湖武侠封面">
+                <span class="type">武侠江湖</span>
+              </div>
+              <div class="body">
+                <h3><a href="#deep">剑雪楼记事</a></h3>
+                <p class="desc">写镖局、酒楼与门派账目之间的江湖，武打干净利落，人情往来写得比刀剑更狠。适合怀念传统武侠叙事的老读者。</p>
+                <div class="tags"><span class="tag">传统武侠</span><span class="tag alt">江湖群像</span><span class="tag grey">双更</span></div>
+                <div class="meta-row"><span class="score">8.6</span><span>连载 · 74 万字</span><span class="hot">追更 1.4 万</span></div>
+              </div>
+            </article>
+
+            <article class="book-card">
+              <div class="cover">
+                <img src="https://picsum.photos/seed/heiniu-bianli08/400/300" width="400" height="300" loading="lazy" alt="便利店夜班手记轻喜剧封面">
+                <span class="type">轻喜剧日常</span>
+              </div>
+              <div class="body">
+                <h3><a href="#deep">便利店夜班手记</a></h3>
+                <p class="desc">夜班店员与形形色色客人的短篇连缀，每章一个客人一个笑点，偶尔有温情收束。适合睡前读两章的轻松节奏。</p>
+                <div class="tags"><span class="tag">短篇连缀</span><span class="tag alt">都市日常</span><span class="tag grey">完结</span></div>
+                <div class="meta-row"><span class="score">8.5</span><span>完本 · 36 万字</span><span class="hot">收藏 3.7 万</span></div>
+              </div>
+            </article>
+
+            <article class="book-card">
+              <div class="cover">
+                <img src="https://picsum.photos/seed/heiniu-fuben02/400/300" width="400" height="300" loading="lazy" alt="第九号副本无限流封面">
+                <span class="type">无限流副本</span>
+              </div>
+              <div class="body">
+                <h3><a href="#deep">第九号副本</a></h3>
+                <p class="desc">规则明确的副本闯关，每个副本都有可推演的判定逻辑，作者会在章末附上本轮规则说明页，适合喜欢解谜的读者。</p>
+                <div class="tags"><span class="tag">规则解谜</span><span class="tag alt">副本闯关</span><span class="tag grey">日更</span></div>
+                <div class="meta-row"><span class="score">8.8</span><span>连载 · 102 万字</span><span class="hot">追更 3.9 万</span></div>
+              </div>
+            </article>
+
+            <article class="book-card">
+              <div class="cover">
+                <img src="https://picsum.photos/seed/heiniu-xiaoyuan06/400/300" width="400" height="300" loading="lazy" alt="高二三班的风纪委员青春校园封面">
+                <span class="type">青春校园</span>
+              </div>
+              <div class="body">
+                <h3><a href="#deep">高二三班的风纪委员</a></h3>
+                <p class="desc">校园日常里的细小摩擦与和解，主角不逆袭、不打脸，靠把事情一件件做完推进。语气轻，细节准。</p>
+                <div class="tags"><span class="tag">校园日常</span><span class="tag alt">成长线</span><span class="tag grey">隔日更</span></div>
+                <div class="meta-row"><span class="score">8.4</span><span>连载 · 51 万字</span><span class="hot">追更 1.2 万</span></div>
+              </div>
+            </article>
+
+            <article class="book-card">
+              <div class="cover">
+                <img src="https://picsum.photos/seed/heiniu-yanjing10/400/300" width="400" height="300" loading="lazy" alt="旧城的眼睛城市怪谈封面">
+                <span class="type">都市悬疑</span>
+              </div>
+              <div class="body">
+                <h3><a href="#deep">旧城的眼睛</a></h3>
+                <p class="desc">城市怪谈路线，以拆迁片区为舞台，每个短案都挂着一件旧物。恐怖感来自日常秩序被轻微扭曲，不做血腥堆叠。</p>
+                <div class="tags"><span class="tag">城市怪谈</span><span class="tag alt">短案集</span><span class="tag grey">双更</span></div>
+                <div class="meta-row"><span class="score">8.6</span><span>连载 · 69 万字</span><span class="hot">追更 2.6 万</span></div>
+              </div>
+            </article>
+
+            <article class="book-card">
+              <div class="cover">
+                <img src="https://picsum.photos/seed/heiniu-qunxing13/400/300" width="400" height="300" loading="lazy" alt="群星不眠星际拓荒封面">
+                <span class="type">科幻星际</span>
+              </div>
+              <div class="body">
+                <h3><a href="#deep">群星不眠</a></h3>
+                <p class="desc">星际拓荒队的群像故事，重点不在战争而在后勤：氧气配给、睡眠周期、通信延迟。硬核细节多，节奏稳。</p>
+                <div class="tags"><span class="tag">拓荒群像</span><span class="tag alt">硬设定</span><span class="tag grey">日更</span></div>
+                <div class="meta-row"><span class="score">8.7</span><span>连载 · 83 万字</span><span class="hot">追更 1.6 万</span></div>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- 3 最新更新 -->
+      <section class="block" id="updates" aria-labelledby="h-updates">
+        <div class="block-hd">
+          <h2 id="h-updates"><span class="en">UPDATES</span>最新更新与动态</h2>
+          <span class="sub">今日 46 章 · 以下为部分</span>
+        </div>
+        <div class="block-bd">
+          <ul class="upd-list">
+            <li><span class="t">今日 09:12</span><span><a class="nm" href="#deep">雾港第七码头</a> <span class="sm">第 312 章已上线，旧案卷宗的关键证人首次露面。</span></span><span class="badge new">终卷</span></li>
+            <li><span class="t">今日 08:40</span><span><a class="nm" href="#deep">赤霄山志</a> <span class="sm">第 486 章更新，宗门年度供奉清账，账房线进入分家危机。</span></span><span class="badge">日更</span></li>
+            <li><span class="t">今日 08:05</span><span><a class="nm" href="#deep">第九号副本</a> <span class="sm">第 402 章更新，附本轮副本判定规则说明页。</span></span><span class="badge">日更</span></li>
+            <li><span class="t">今日 07:30</span><span><a class="nm" href="#deep">凌晨四点的铁道</a> <span class="sm">第 351 章更新，“夜行货车案”进入收网阶段。</span></span><span class="badge">日更</span></li>
+            <li><span class="t">昨日 22:18</span><span><a class="nm" href="#deep">半人马座来信</a> <span class="sm">第 268 章更新，第二次通信延迟被确认存在人为干预。</span></span><span class="badge">双更</span></li>
+            <li><span class="t">昨日 21:02</span><span><a class="nm" href="#deep">北门待漏</a> <span class="sm">第 388 章更新，台谏联名奏疏递入中书。</span></span><span class="badge">隔日</span></li>
+            <li><span class="t">昨日 20:15</span><span><a class="nm" href="#deep">剑雪楼记事</a> <span class="sm">第 296 章更新，镖局分号账目出现缺口。</span></span><span class="badge">双更</span></li>
+            <li><span class="t">昨日 19:44</span><span><a class="nm" href="#deep">旧城的眼睛</a> <span class="sm">第 274 章更新，“搪瓷缸案”短篇完结，新短案开篇。</span></span><span class="badge">双更</span></li>
+            <li><span class="t">昨日 18:30</span><span><a class="nm" href="#deep">群星不眠</a> <span class="sm">第 330 章更新，拓荒队第三次氧气配给调整生效。</span></span><span class="badge">日更</span></li>
+            <li><span class="t">昨日 17:10</span><span><a class="nm" href="#deep">高二三班的风纪委员</a> <span class="sm">第 208 章更新，期中值周安排引发的小摩擦收束。</span></span><span class="badge">隔日</span></li>
+            <li><span class="t">昨日 16:20</span><span><a class="nm" href="#deep">春山有信</a> <span class="sm">番外《邮包里的旧照片》上线，补完第二段人生结尾。</span></span><span class="badge new">番外</span></li>
+            <li><span class="t">昨日 15:00</span><span><a class="nm" href="#deep">便利店夜班手记</a> <span class="sm">完本后追加作者后记，谈夜班素材的采集方式。</span></span><span class="badge">后记</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 4 分类入口 + 筛选 -->
+      <section class="block" id="cats" aria-labelledby="h-cats">
+        <div class="block-hd">
+          <h2 id="h-cats"><span class="en">CATEGORIES</span>分类索引：按类型挑书</h2>
+          <span class="sub">点击分类可筛选下方书目</span>
+        </div>
+        <div class="block-bd">
+          <div class="cat-grid" id="catGrid" role="group" aria-label="按类型筛选书目">
+            <button class="cat-btn" type="button" data-cat="全部" aria-pressed="true">全部类型<span class="c">12</span></button>
+            <button class="cat-btn" type="button" data-cat="都市悬疑" aria-pressed="false">都市悬疑<span class="c">2</span></button>
+            <button class="cat-btn" type="button" data-cat="东方玄幻" aria-pressed="false">东方玄幻<span class="c">1</span></button>
+            <button class="cat-btn" type="button" data-cat="科幻星际" aria-pressed="false">科幻星际<span class="c">2</span></button>
+            <button class="cat-btn" type="button" data-cat="历史权谋" aria-pressed="false">历史权谋<span class="c">1</span></button>
+            <button class="cat-btn" type="button" data-cat="女性成长" aria-pressed="false">女性成长<span class="c">1</span></button>
+            <button class="cat-btn" type="button" data-cat="刑侦推理" aria-pressed="false">刑侦推理<span class="c">1</span></button>
+            <button class="cat-btn" type="button" data-cat="武侠江湖" aria-pressed="false">武侠江湖<span class="c">1</span></button>
+            <button class="cat-btn" type="button" data-cat="轻喜剧日常" aria-pressed="false">轻喜剧日常<span class="c">1</span></button>
+            <button class="cat-btn" type="button" data-cat="无限流副本" aria-pressed="false">无限流副本<span class="c">1</span></button>
+            <button class="cat-btn" type="button" data-cat="青春校园" aria-pressed="false">青春校园<span class="c">1</span></button>
+          </div>
+          <p class="filter-note">当前筛选：<b id="curCat">全部类型</b> · 共 <b id="resCount">12</b> 本</p>
+          <div class="filter-result" id="filterResult" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <!-- 5 深度解析 -->
+      <section class="block" id="deep" aria-labelledby="h-deep">
+        <div class="block-hd">
+          <h2 id="h-deep"><span class="en">IN DEPTH</span>深度解析：四类书目的差异与选读判断</h2>
+          <span class="sub">约 480 字</span>
+        </div>
+        <div class="block-bd prose">
+          <p>黑牛小说网的书目类型差异，最直观的落点不在题材标签，而在“信息给出的速度”。同样是悬疑，社会派与城市怪谈的阅读体验完全不同；同样是玄幻，宗门成长和修真经营的爽点来源几乎相反。把这一点想清楚，选书效率会高很多。</p>
+
+          <h3>悬疑：社会派与怪谈的两种耐心</h3>
+          <p>《雾港第七码头》属于社会派，前二十万字一直在铺关系网，线索密度高但回报慢；《旧城的眼睛》走城市怪谈路线，每个短案十到十二章收束，节奏快但整体主线较淡。判断方式很简单：如果你习惯一次读完一个完整案件，先从短案集入手；如果你更喜欢人物关系逐步收紧，社会派更合适。</p>
+
+          <h3>玄幻：成长流与经营流的爽点差异</h3>
+          <p>《赤霄山志》把资源调度放在前台，主角的每一次晋升都对应一笔账、一次人事安排，快感来自“算得清”；传统宗门成长流则更依赖战斗升级与境界突破。两类的读者重合度不高，先确认自己是想看打赢，还是想看算赢。</p>
+
+          <h3>科幻与历史：设定密度与阅读门槛</h3>
+          <p>科幻方向中，《半人马座来信》用通信延迟作为叙事发动机，需要读者接受一定的物理设定；《群星不眠》则把重心放在后勤与群像，门槛更低。《北门待漏》属于制度流历史，大量篇幅在官制与公文流程上，读之前最好确认自己能接受“没有打斗的高潮”。</p>
+
+          <h3>判断一本书值不值得投入的三个维度</h3>
+          <ul>
+            <li><strong>更新稳定性：</strong>标注“日更”“双更”的作品更适合追更，隔日更和终卷期作品更适合养肥再读。</li>
+            <li><strong>章节长度：</strong>单章 2500 字以下适合碎片时间，3000 字以上更适合整块时间阅读。</li>
+            <li><strong>回收习惯：</strong>看作者是否在卷末做支线回收。悬疑与无限流尤其要看这一条；《第九号副本》每轮副本附规则说明页，就是明显的回收型写法。</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 6 体验指南 -->
+      <section class="block" id="guide" aria-labelledby="h-guide">
+        <div class="block-hd">
+          <h2 id="h-guide"><span class="en">GUIDE</span>阅读路径：从哪一本开始读</h2>
+          <span class="sub">按经验与时间安排</span>
+        </div>
+        <div class="block-bd">
+          <div class="steps">
+            <div class="step">
+              <h3>先定爽点，再定类型</h3>
+              <p>想看推理就选刑侦推理与都市悬疑；想看资源调度和群像就选修真经营；想看情感与生活质感，女性成长与轻喜剧日常更合适。</p>
+            </div>
+            <div class="step">
+              <h3>用前三章判断节奏</h3>
+              <p>第一章看设定是否清晰，第三章看钩子是否成立。三章之内还没建立明确冲突的书，通常后面也不会突然变快。</p>
+            </div>
+            <div class="step">
+              <h3>看更新状态决定追或养</h3>
+              <p>日更作品可以边追边等；隔日更和终卷期作品建议先攒二十章。完本作品优先看总章数，四十万字左右适合两周读完。</p>
+            </div>
+            <div class="step">
+              <h3>同类比较看回收率</h3>
+              <p>同类型两本书，优先选卷末会回收支线的那本。悬疑看旧案是否落地，无限流看规则是否自洽，历史看人事是否闭环。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7 FAQ -->
+      <section class="block" id="faq" aria-labelledby="h-faq">
+        <div class="block-hd">
+          <h2 id="h-faq"><span class="en">FAQ</span>常见问题</h2>
+          <span class="sub">6 个高频提问</span>
+        </div>
+        <div class="block-bd faq">
+          <details>
+            <summary>黑牛小说网的都市悬疑一般多久更新一次？</summary>
+            <p class="ans">以站内标注为准。社会派双线作品多为隔日双更，单次两章合计约 5000 字；城市怪谈类短案集以日更为主，单章 2500—3000 字。进入终卷期后，部分作者会调整为日更以加快收尾。</p>
+          </details>
+          <details>
+            <summary>东方玄幻里的“修真经营”和传统宗门成长流有什么区别？</summary>
+            <p class="ans">经营流把资源、人事、账目放在前台，主角的成长往往体现为一次成功的调度；传统成长流以境界突破和战斗胜负为核心。前者读起来更像看一份被写活的账本，后者更强调对抗强度。两者对读者的耐心要求不同。</p>
+          </details>
+          <details>
+            <summary>第一次接触科幻星际，从哪一本开始读比较好？</summary>
+            <p class="ans">建议从《群星不眠》入手。它把重心放在拓荒队的后勤与群像上，物理设定密度适中，不需要额外背景知识。读完再读《半人马座来信》，后者对通信延迟等概念的使用更硬，需要更多注意力。</p>
+          </details>
+          <details>
+            <summary>无限流副本的“规则说明页”是什么？</summary>
+            <p class="ans">部分作者会在每个副本结束时附一页规则复盘，说明本轮判定的依据、哪些线索是有效伏笔。这类说明页不影响正文阅读，但能帮助读者验证自己的推理，也方便判断作者是否在认真设计规则。</p>
+          </details>
+          <details>
+            <summary>历史权谋类的评判标准通常是什么？</summary>
+            <p class="ans">主要看三点：官制与流程是否自洽、人事博弈是否有代价、主角的选择是否受制度约束。《北门待漏》在这三点上完成度较高，尤其是奏疏往返与朝会流程写得细，读起来更像一份可推演的制度记录。</p>
+          </details>
+          <details>
+            <summary>完本和连载应该怎么选？</summary>
+            <p class="ans">时间紧就选完本，四十万字左右的完本作品通常两周内可以读完，且不用担心断更。想参与讨论、跟作者互动就选连载。终卷期作品介于两者之间，既有讨论热度，也不用等太久。</p>
+          </details>
+        </div>
+      </section>
+
+      <!-- 8 用户评论 -->
+      <section class="block" id="comments" aria-labelledby="h-cmt">
+        <div class="block-hd">
+          <h2 id="h-cmt"><span class="en">COMMENTS</span>读者评论</h2>
+          <span class="sub">14 条 · 来自书架与书评区</span>
+        </div>
+        <div class="block-bd">
+          <div class="cmt-list">
+            <div class="cmt"><div class="who"><span class="av">林</span><span class="nick">林间旧事</span><span class="st">★★★★★</span></div><p>《雾港第七码头》终卷这几章回收得挺稳，十年前那条线的证人一出来，前面很多细节就对上了。</p><div class="subj">关于 雾港第七码头</div></div>
+            <div class="cmt"><div class="who"><span class="av">陈</span><span class="nick">陈皮不加糖</span><span class="st">★★★★☆</span></div><p>《赤霄山志》好看是好看，就是账目部分我经常要往回翻，人物太多容易记混。建议做个角色表。</p><div class="subj">关于 赤霄山志</div></div>
+            <div class="cmt"><div class="who"><span class="av">苏</span><span class="nick">苏木南</span><span class="st">★★★★★</span></div><p>《半人马座来信》把通信延迟写成叙事发动机，这个思路很新。第 268 章那个延迟被干预的设定，我回头翻了三次。</p><div class="subj">关于 半人马座来信</div></div>
+            <div class="cmt"><div class="who"><span class="av">赵</span><span class="nick">赵家老三</span><span class="st">★★★☆☆</span></div><p>《北门待漏》我读得有点吃力，公文部分太密了。喜欢制度流的朋友应该会喜欢，我可能更适合看打斗多的。</p><div class="subj">关于 北门待漏</div></div>
+            <div class="cmt"><div class="who"><span class="av">何</span><span class="nick">何须问归期</span><span class="st">★★★★★</span></div><p>《春山有信》看完缓了两天。小城邮局那三段人生写得克制，番外补的那张旧照片尤其好。</p><div class="subj">关于 春山有信</div></div>
+            <div class="cmt"><div class="who"><span class="av">吴</span><span class="nick">吴钩霜雪</span><span class="st">★★★★☆</span></div><p>《凌晨四点的铁道》单元案质量稳定，就是主线藏得太深，我追到 300 章才反应过来时刻表是关键。</p><div class="subj">关于 凌晨四点的铁道</div></div>
+            <div class="cmt"><div class="who"><span class="av">周</span><span class="nick">周末不加班</span><span class="st">★★★★★</span></div><p>《便利店夜班手记》是我睡前固定两章，笑点不吵，结尾偶尔扎一下。完本了有点舍不得。</p><div class="subj">关于 便利店夜班手记</div></div>
+            <div class="cmt"><div class="who"><span class="av">郑</span><span class="nick">郑三观</span><span class="st">★★★★☆</span></div><p>《第九号副本》的规则说明页挺实用，能验证自己有没有漏线索。不过有几轮判定我觉得偏松，见仁见智。</p><div class="subj">关于 第九号副本</div></div>
+            <div class="cmt"><div class="who"><span class="av">孙</span><span class="nick">孙小满</span><span class="st">★★★★★</span></div><p>《剑雪楼记事》的武打干净，镖局分号那段的账目缺口埋得妙，江湖写得像真在做生意。</p><div class="subj">关于 剑雪楼记事</div></div>
+            <div class="cmt"><div class="who"><span class="av">冯</span><span class="nick">冯家阿姊</span><span class="st">★★★★☆</span></div><p>《旧城的眼睛》不吓人，但看完会有点不舒服，那种日常被扭了一下的感觉。搪瓷缸案收得不错。</p><div class="subj">关于 旧城的眼睛</div></div>
+            <div class="cmt"><div class="who"><span class="av">许</span><span class="nick">许半仙</span><span class="st">★★★★★</span></div><p>《群星不眠》的氧气配给写得比我见过的很多硬科幻都细，拓荒队的群像也没崩，难得。</p><div class="subj">关于 群星不眠</div></div>
+            <div class="cmt"><div class="who"><span class="av">钱</span><span class="nick">钱多多不多</span><span class="st">★★★☆☆</span></div><p>《高二三班的风纪委员》节奏偏慢，我看了三十章才习惯。喜欢日常向的会觉得舒服，追爽点的可能不适合。</p><div class="subj">关于 高二三班的风纪委员</div></div>
+            <div class="cmt"><div class="who"><span class="av">李</span><span class="nick">李十二郎</span><span class="st">★★★★☆</span></div><p>分类索引做得挺清楚，我第一次来就是按“刑侦推理”找到《凌晨四点的铁道》的，省了不少时间。</p><div class="subj">关于 分类索引</div></div>
+            <div class="cmt"><div class="who"><span class="av">韩</span><span class="nick">韩江雪</span><span class="st">★★★★★</span></div><p>希望悬疑频道多来点社会派，《雾港第七码头》这种双线追凶太对我胃口了，终卷别烂尾就行。</p><div class="subj">关于 都市悬疑频道</div></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9 相关资讯 -->
+      <section class="block" id="news" aria-labelledby="h-news">
+        <div class="block-hd">
+          <h2 id="h-news"><span class="en">NEWS</span>相关资讯</h2>
+          <span class="sub">6 条 · 2026 年 11 月</span>
+        </div>
+        <div class="block-bd">
+          <div class="news-list">
+            <article class="news">
+              <img src="https://picsum.photos/seed/heiniu-news-wugang21/600/400" width="600" height="400" loading="lazy" alt="雾港第七码头终卷上线资讯配图">
+              <div>
+                <h3><a href="#deep">《雾港第七码头》进入终卷，旧案证人线开启</a></h3>
+                <p class="dt">2026-11-27</p>
+                <p>第 312 章上线后，十年前旧案的关键证人首次露面，作者在章末说明终卷将用十二到十五章完成全部支线回收。</p>
+              </div>
+            </article>
+            <article class="news">
+              <img src="https://picsum.photos/seed/heiniu-news-chixiao22/600/400" width="600" height="400" loading="lazy" alt="赤霄山志修真经营专题配图">
+              <div>
+                <h3><a href="#deep">修真经营题材走热，《赤霄山志》带动同类新书上线</a></h3>
+                <p class="dt">2026-11-24</p>
+                <p>近一个月站内新增四本以资源调度为核心的玄幻新书，其中三本标注“经营流”，读者讨论集中在账目写法的可信度上。</p>
+              </div>
+            </article>
+            <article class="news">
+              <img src="https://picsum.photos/seed/heiniu-news-fuben23/600/400" width="600" height="400" loading="lazy" alt="第九号副本规则说明页改版配图">
+              <div>
+                <h3><a href="#deep">《第九号副本》规则说明页改版，增加判定依据列表</a></h3>
+                <p class="dt">2026-11-20</p>
+                <p>新版说明页把每轮副本的有效线索、无效干扰与判定顺序分列，作者表示后续副本会沿用这一格式。</p>
+              </div>
+            </article>
+            <article class="news">
+              <img src="https://picsum.photos/seed/heiniu-news-chunshan24/600/400" width="600" height="400" loading="lazy" alt="春山有信番外上线资讯配图">
+              <div>
+                <h3><a href="#deep">《春山有信》番外《邮包里的旧照片》上线</a></h3>
+                <p class="dt">2026-11-18</p>
+                <p>番外补完第二段人生的结尾，约 1.2 万字，作者在后记中说明素材来自小城邮局的真实书信整理。</p>
+              </div>
+            </article>
+            <article class="news">
+              <img src="https://picsum.photos/seed/heiniu-news-beimen25/600/400" width="600" height="400" loading="lazy" alt="北门待漏制度流讨论配图">
+              <div>
+                <h3><a href="#deep">历史权谋讨论焦点转向制度细节，《北门待漏》被多次引用</a></h3>
+                <p class="dt">2026-11-15</p>
+                <p>书评区近期出现多篇长文讨论台谏流程与奏疏往返的写法，其中多数以《北门待漏》第 380—388 章为样本。</p>
+              </div>
+            </article>
+            <article class="news">
+              <img src="https://picsum.photos/seed/heiniu-news-bianli26/600/400" width="600" height="400" loading="lazy" alt="便利店夜班手记完本后记配图">
+              <div>
+                <h3><a href="#deep">《便利店夜班手记》完本后追加作者后记</a></h3>
+                <p class="dt">2026-11-12</p>
+                <p>后记约 6000 字，讲述夜班素材的采集方式与几个被删掉的客人故事，完本后仍保持每周一次的更新频率。</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 10 相关推荐 -->
+      <section class="block" id="related" aria-labelledby="h-rel">
+        <div class="block-hd">
+          <h2 id="h-rel"><span class="en">RELATED</span>相关推荐：延伸方向</h2>
+          <span class="sub">8 个索引</span>
+        </div>
+        <div class="block-bd">
+          <div class="tag-index">
+            <a href="#cats">社会派双线追凶</a>
+            <a href="#cats">修真经营与宗门账目</a>
+            <a href="#cats">硬科幻通信延迟</a>
+            <a href="#cats">制度流官制博弈</a>
+            <a href="#cats">单元案件本格推理</a>
+            <a href="#cats">城市怪谈短案集</a>
+            <a href="#cats">规则解谜副本闯关</a>
+            <a href="#cats">小城现实题材成长</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 11 榜单 -->
+      <section class="block" id="rank" aria-labelledby="h-rank">
+        <div class="block-hd">
+          <h2 id="h-rank"><span class="en">RANKING</span>本周完本与追更榜</h2>
+          <span class="sub">按收藏与追更综合</span>
+        </div>
+        <div class="block-bd">
+          <ol class="rank-list">
+            <li><span class="nm">春山有信<span class="sm">女性成长 · 完本 42 万字</span></span><span class="v">收藏 5.8 万</span></li>
+            <li><span class="nm">赤霄山志<span class="sm">东方玄幻 · 连载 112 万字</span></span><span class="v">追更 4.6 万</span></li>
+            <li><span class="nm">第九号副本<span class="sm">无限流副本 · 连载 102 万字</span></span><span class="v">追更 3.9 万</span></li>
+            <li><span class="nm">便利店夜班手记<span class="sm">轻喜剧日常 · 完本 36 万字</span></span><span class="v">收藏 3.7 万</span></li>
+            <li><span class="nm">雾港第七码头<span class="sm">都市悬疑 · 连载 78 万字</span></span><span class="v">追更 3.2 万</span></li>
+            <li><span class="nm">旧城的眼睛<span class="sm">都市悬疑 · 连载 69 万字</span></span><span class="v">追更 2.6 万</span></li>
+            <li><span class="nm">北门待漏<span class="sm">历史权谋 · 连载 96 万字</span></span><span class="v">追更 2.4 万</span></li>
+            <li><span class="nm">凌晨四点的铁道<span class="sm">刑侦推理 · 连载 88 万字</span></span><span class="v">追更 2.1 万</span></li>
+          </ol>
+        </div>
+      </section>
+
+    </div><!-- /main-col -->
+
+    <!-- 右辅助栏 -->
+    <aside class="rail-r" aria-label="辅助信息">
+      <div class="card">
+        <div class="card-h">本周热榜<span class="cnt">TOP5</span></div>
+        <ul class="mini-list" style="padding:6px 14px 12px">
+          <li><a class="nm" href="#picks">赤霄山志</a><span class="sm">宗门账房线进入分家危机</span></li>
+          <li><a class="nm" href="#picks">雾港第七码头</a><span class="sm">终卷开启，旧案证人露面</span></li>
+          <li><a class="nm" href="#picks">第九号副本</a><span class="sm">规则说明页改版上线</span></li>
+          <li><a class="nm" href="#picks">春山有信</a><span class="sm">番外补完第二段人生</span></li>
+          <li><a class="nm" href="#picks">北门待漏</a><span class="sm">台谏联名奏疏递入中书</span></li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-h">更新流</div>
+        <ul class="mini-list" style="padding:6px 14px 12px">
+          <li><a class="nm" href="#updates">凌晨四点的铁道</a><span class="sm">09 分钟前 · 第 351 章</span></li>
+          <li><a class="nm" href="#updates">群星不眠</a><span class="sm">32 分钟前 · 第 330 章</span></li>
+          <li><a class="nm" href="#updates">剑雪楼记事</a><span class="sm">1 小时前 · 第 296 章</span></li>
+          <li><a class="nm" href="#updates">高二三班的风纪委员</a><span class="sm">2 小时前 · 第 208 章</span></li>
+          <li><a class="nm" href="#updates">半人马座来信</a><span class="sm">昨日 22:18 · 第 268 章</span></li>
+        </ul>
+      </div>
+      <div class="card card-pad side-note">
+        <strong>书架提示</strong><br>
+        追更提醒按章节更新触发，终卷期作品会额外标注预计完结章数，方便安排阅读时间。
+      </div>
+    </aside>
+
+  </div><!-- /portal -->
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <div class="bf">
+          <svg width="34" height="34" viewBox="0 0 48 48" role="img" aria-label="黑牛小说网页尾标志">
+            <rect x="1.5" y="1.5" width="45" height="45" rx="11" fill="#1b3a5c"/>
+            <path d="M12 15.5c0-1.4 1.1-2.5 2.5-2.5h3.1c.9 0 1.7.5 2.1 1.2l2.6 4.3h5.4l2.6-4.3c.4-.7 1.2-1.2 2.1-1.2h3.1c1.4 0 2.5 1.1 2.5 2.5v17c0 1.4-1.1 2.5-2.5 2.5h-2.6c-1.4 0-2.5-1.1-2.5-2.5V23l-3.4 5.3c-.9 1.4-3.1 1.4-4 0L20 23v9.5c0 1.4-1.1 2.5-2.5 2.5h-3C13.1 35 12 33.9 12 32.5v-17z" fill="#f7f5f0"/>
+            <circle cx="36" cy="13" r="4" fill="#c2542a"/>
+          </svg>
+          <strong>黑牛小说网</strong>
+        </div>
+        <p>以中文长篇连载为核心的类型阅读站，覆盖都市悬疑、东方玄幻、科幻星际、历史权谋、女性成长等九个方向，按更新节奏与回收习惯整理书目，帮助读者用十分钟判断一本书是否值得投入。</p>
+      </div>
+      <div class="foot-col">
+        <h4>类型频道</h4>
+        <ul>
+          <li><a href="#cats">都市悬疑</a></li>
+          <li><a href="#cats">东方玄幻</a></li>
+          <li><a href="#cats">科幻星际</a></li>
+          <li><a href="#cats">历史权谋</a></li>
+          <li><a href="#cats">刑侦推理</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>阅读入口</h4>
+        <ul>
+          <li><a href="#picks">精选书目</a></li>
+          <li><a href="#updates">更新动态</a></li>
+          <li><a href="#rank">本周榜单</a></li>
+          <li><a href="#guide">阅读路径</a></li>
+          <li><a href="#related">延伸方向</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>帮助与说明</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#overview">站内概览</a></li>
+          <li><a href="#comments">读者评论</a></li>
+          <li><a href="#news">相关资讯</a></li>
+          <li><a href="#deep">深度解析</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© 2026 黑牛小说网 · 内容索引与书目信息以站内标注为准</span>
+      <span class="sep">书目评分、追更数与章节进度均为站内展示数据，随更新变动</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 书目数据：与精选卡片一致 */
+  var books = [
+    {n:"雾港第七码头",c:"都市悬疑",d:"双线追凶 · 终卷"},
+    {n:"赤霄山志",c:"东方玄幻",d:"修真经营 · 日更"},
+    {n:"半人马座来信",c:"科幻星际",d:"硬科幻 · 双更"},
+    {n:"北门待漏",c:"历史权谋",d:"制度流 · 隔日更"},
+    {n:"春山有信",c:"女性成长",d:"现实题材 · 完本"},
+    {n:"凌晨四点的铁道",c:"刑侦推理",d:"单元案件 · 日更"},
+    {n:"剑雪楼记事",c:"武侠江湖",d:"传统武侠 · 双更"},
+    {n:"便利店夜班手记",c:"轻喜剧日常",d:"短篇连缀 · 完本"},
+    {n:"第九号副本",c:"无限流副本",d:"规则解谜 · 日更"},
+    {n:"高二三班的风纪委员",c:"青春校园",d:"校园日常 · 隔日更"},
+    {n:"旧城的眼睛",c:"都市悬疑",d:"城市怪谈 · 双更"},
+    {n:"群星不眠",c:"科幻星际",d:"拓荒群像 · 日更"}
+  ];
+
+  var grid = document.getElementById("catGrid");
+  var out = document.getElementById("filterResult");
+  var curCat = document.getElementById("curCat");
+  var resCount = document.getElementById("resCount");
+  var activeCat = "全部";
+
+  function render(){
+    var list = activeCat === "全部" ? books : books.filter(function(b){ return b.c === activeCat; });
+    curCat.textContent = activeCat;
+    resCount.textContent = list.length;
+    if(!list.length){
+      out.innerHTML = '<div class="empty">该分类下暂无可显示书目，试试其他类型或查看全部。</div>';
+      return;
+    }
+    out.innerHTML = list.map(function(b){
+      return '<div class="fr-item"><div class="h">'+b.n+'</div><div class="d">'+b.c+' · '+b.d+'</div></div>';
+    }).join("");
+  }
+
+  if(grid){
+    grid.addEventListener("click", function(e){
+      var btn = e.target.closest(".cat-btn");
+      if(!btn) return;
+      activeCat = btn.getAttribute("data-cat");
+      Array.prototype.forEach.call(grid.querySelectorAll(".cat-btn"), function(b){
+        b.setAttribute("aria-pressed", b === btn ? "true" : "false");
+      });
+      render();
+    });
+  }
+  render();
+
+  /* 搜索：本地查找，带无结果反馈 */
+  var form = document.getElementById("searchForm");
+  var q = document.getElementById("q");
+  if(form){
+    form.addEventListener("submit", function(e){
+      e.preventDefault();
+      var kw = (q.value || "").trim();
+      if(!kw){ activeCat = "全部"; render(); return; }
+      var hit = books.filter(function(b){
+        return b.n.indexOf(kw) > -1 || b.c.indexOf(kw) > -1 || b.d.indexOf(kw) > -1;
+      });
+      curCat.textContent = "搜索「" + kw + "」";
+      resCount.textContent = hit.length;
+      Array.prototype.forEach.call(grid.querySelectorAll(".cat-btn"), function(b){
+        b.setAttribute("aria-pressed", b.getAttribute("data-cat") === "全部" ? "false" : "false");
+      });
+      if(!hit.length){
+        out.innerHTML = '<div class="empty">没有找到与「'+kw+'」匹配的书目，试试书名片段或类型词，如“悬疑”“副本”“完本”。</div>';
+      } else {
+        out.innerHTML = hit.map(function(b){
+          return '<div class="fr-item"><div class="h">'+b.n+'</div><div class="d">'+b.c+' · '+b.d+'</div></div>';
+        }).join("");
+      }
+      var cats = document.getElementById("cats");
+      if(cats) cats.scrollIntoView({behavior:"smooth", block:"start"});
+    });
+  }
+
+  /* 加入书架提示 */
+  var bm = document.getElementById("bookmarkHint");
+  if(bm){
+    bm.addEventListener("click", function(){
+      var old = bm.textContent;
+      bm.textContent = "已加入书架";
+      bm.disabled = true;
+      setTimeout(function(){ bm.textContent = old; bm.disabled = false; }, 1800);
+    });
+  }
+})();
+</script>
+</body>
+  </html>
